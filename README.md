@@ -1,8 +1,8 @@
-# 🚀 Exo Ape Clone
+# 🚀 Exo Ape design
 
-A visually stunning **Inspiration Design the Exo Ape website** built with modern frontend technologies, focusing on **smooth animations, micro-interactions, and immersive UI experience**.
+A visually stunning **inspired design of the Exo Ape website**, built with modern frontend technologies, focusing on **smooth animations, micro-interactions, and immersive UI experience**.
 
-🔗 **Live Demo:** (https://myexoape.netlify.app/)
+🔗 **Live Demo:** https://myexoape.netlify.app/
 
 ---
 
@@ -12,8 +12,8 @@ A visually stunning **Inspiration Design the Exo Ape website** built with modern
 * 🎬 Advanced animations using GSAP & Framer Motion
 * 🖱️ Scroll-based interactions (ScrollTrigger)
 * 🎨 Clean and modern UI
-* 📱 Responsive design
-* 🔥 Micro-interactions for better UX
+* 📱 Fully responsive design
+* 🔥 Micro-interactions for enhanced UX
 
 ---
 
@@ -24,27 +24,42 @@ A visually stunning **Inspiration Design the Exo Ape website** built with modern
 * **ScrollTrigger** – Scroll-based animation control
 * **Framer Motion** – Declarative animations
 * **Locomotive Scroll** – Smooth scrolling effects
-* **Taiwind css**- for better responsive styling
+* **Tailwind CSS** – Responsive and utility-first styling
 
 ---
 
 ## 📦 Installation
 
+Clone the repository:
+
+```bash
 git clone https://github.com/Ranjan20Das/Exo-Ape.git
 cd Exo-Ape
+```
 
 Install dependencies:
 
+```bash
 npm install
+```
 
 Run the project:
 
+```bash
 npm start
+```
 
-Open in browser:
+Open in your browser:
 
+```
 http://localhost:3000
-📁 Project Structure
+```
+
+---
+
+## 📁 Project Structure
+
+```
 Exo-Ape/
 │── public/
 │── src/
@@ -53,51 +68,76 @@ Exo-Ape/
 │   ├── assets/
 │   └── App.jsx
 │── package.json
-🎯 Learning Highlights
-Mastered GSAP animations & timelines
-Implemented scroll-based storytelling UI
-Built smooth scrolling with Locomotive Scroll
-Improved component-based architecture in React
-Focused on UI/UX details and performance
-🚀 Deployment
+```
 
-This project is deployed on Netlify.
+---
 
-To deploy your own:
+## 🎯 Learning Highlights
 
-Push code to GitHub
-Connect repo to Netlify
-Deploy with one click
-🤝 Contributing
+* Mastered **GSAP animations & timelines**
+* Implemented **scroll-based storytelling UI**
+* Built **smooth scrolling with Locomotive Scroll**
+* Improved **component-based architecture in React**
+* Focused on **UI/UX details and performance**
+
+---
+
+## 🚀 Deployment
+
+This project is deployed on **Netlify**.
+
+### To deploy your own:
+
+1. Push code to GitHub
+2. Connect your repository to Netlify
+3. Deploy with one click
+
+---
+
+## 🤝 Contributing
 
 Contributions are welcome!
 
-Steps:
+### Steps:
 
-Fork the repository
+1. Fork the repository
+2. Create a new branch:
 
-Create a new branch
+   ```bash
+   git checkout -b feature/YourFeature
+   ```
+3. Commit your changes:
 
-git checkout -b feature/YourFeature
+   ```bash
+   git commit -m "Add YourFeature"
+   ```
+4. Push to the branch:
 
-Commit changes
+   ```bash
+   git push origin feature/YourFeature
+   ```
+5. Open a Pull Request
 
-git commit -m "Add YourFeature"
+---
 
-Push to branch
+## 📜 License
 
-git push origin feature/YourFeature
-Open a Pull Request
-📜 License
+This project is licensed under the **MIT License**.
 
-This project is licensed under the MIT License.
+---
 
-🙌 Acknowledgements
-Inspired by the original design: https://www.exoape.com/
-Thanks to open-source libraries and creators
-👨‍💻 Author
+## 🙌 Acknowledgements
 
-Ranjan Das
+* Inspired by the original design: https://www.exoape.com/
+* Thanks to open-source libraries and creators
+
+---
+
+## 👨‍💻 Author
+
+**Ranjan Das**
 🔗 https://github.com/Ranjan20Das
+
+---
 
 ⭐ If you like this project, give it a star!
